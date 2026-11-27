@@ -10,7 +10,7 @@
 openjdk version "17.0.21.1" 2026-11-17
 OpenJDK Runtime Environment (build 17.0.21.1+2-1-26.04.1-Ubuntu)
 OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)
-[1mApache Maven 3.9.12[m
+Apache Maven 3.9.12
 Maven home: /usr/share/maven
 Java version: 17.0.21.1, vendor: Ubuntu, runtime: /usr/lib/jvm/java-17-openjdk-amd64
 Default locale: en, platform encoding: UTF-8
@@ -86,4 +86,4 @@ Equivalent мутант олдсонгүй: 46 мутант бүр ямар нэ
 
 **Тайлбар.** gpa = 3.8, credits = 15 нь заагийн утга тул 100% тэтгэлэг авах ёстой. Мутант үүнийг 70 болгосон тул B2-ийн зааг тест үүнийг барьж чадсан. Бүтэн гаралт: results/mvn-test-manual-mutant.txt.
 
-**Equivalent мутант.** (Өөрийн зохиосон мутант, яагаад ямар ч тест барихгүйг 2 өгүүлбэрээр энд бичнэ.)
+**Equivalent мутант.** scholarship() функцийн эхэнд if (false) { return -1; } блок нэмсэн. Нөхцөл үргэлж худал тул энэ блок хэзээ ч ажиллахгүй, тиймээс ямар ч оролтод гаралт өөрчлөгдөхгүй. Тиймээс ямар ч тест энэ өөрчлөлтийг илрүүлж чадахгүй, мутантыг устгах тест барих шаардлагагүй.
