@@ -1,0 +1,19 @@
+  20 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  20 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  23 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  24 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  25 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  26 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  48 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  48 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  48 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  52 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  52 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  52 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  52 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  53 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  53 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  53 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  53 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  54 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+SURVIVED total: 18

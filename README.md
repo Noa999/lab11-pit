@@ -54,3 +54,12 @@ OS name: "linux", version: "6.18.33.2-microsoft-standard-wsl2", arch: "amd64", f
 | 54 | boundary (gpa >= 3.0); return 50 → 0; removed conditional x2 | 4 | Тест дутуу | 50 гэсэн утга шалгагдаагүй, 3.0 заагийн тест байхгүй. | B1 + B2: 3.0 заагууд |
 
 Equivalent мутант олдсонгүй: 46 мутант бүр ямар нэг хүчинтэй оролтод зан төлөвийг өөрчилдөг тул бүгд "Тест дутуу".
+
+## B. Тестүүдийг хүчтэй болгох
+
+| Хэмжилт | Generated | Killed | Mutation score | Test strength | Файл |
+|---|---|---|---|---|---|
+| Starter | 63 | 17 | 27% | 27% | results/pit-start.txt |
+| B1 (яг утгын assertion) | 63 | 45 | 71% | 71% | results/pit-B1.txt |
+
+**B1.** assertNotNull болон "муж дотор байна уу" гэсэн шалгалтуудыг letterGrade, gpa, scholarship-ийн ЯГ утгын assertEquals болгосон (жишээ нь letterGrade(95) нь "A", gpa({95, 85}) нь 3.5, scholarship(3.9, 16, false) нь 100). Үр дүнд 28 мутант нэмж устсан (17 → 45). Үлдсэн 18 амьд мутантын жагсаалт: results/pit-B1-survivors.txt. B2-т зааг утгын тест нэмнэ.
