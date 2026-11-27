@@ -1,0 +1,47 @@
+  20 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  20 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  23 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  23 | letterGrade  | EmptyObjectReturnValsMutator           | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+  23 | letterGrade  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  23 | letterGrade  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  24 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  24 | letterGrade  | EmptyObjectReturnValsMutator           | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+  24 | letterGrade  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  24 | letterGrade  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  25 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  25 | letterGrade  | EmptyObjectReturnValsMutator           | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+  25 | letterGrade  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  25 | letterGrade  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  26 | letterGrade  | ConditionalsBoundaryMutator            | changed conditional boundary
+  26 | letterGrade  | EmptyObjectReturnValsMutator           | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+  26 | letterGrade  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  26 | letterGrade  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  27 | letterGrade  | EmptyObjectReturnValsMutator           | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+  36 | gpa          | SwitchMutator                          | Changed switch default to be first case
+  38 | gpa          | MathMutator                            | Replaced double addition with subtraction
+  40 | gpa          | MathMutator                            | Replaced double addition with subtraction
+  44 | gpa          | PrimitiveReturnsMutator                | replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa
+  48 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  48 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  48 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  51 | scholarship  | RemoveConditionalMutator_EQUAL_ELSE    | removed conditional - replaced equality check with false
+  51 | scholarship  | RemoveConditionalMutator_EQUAL_IF      | removed conditional - replaced equality check with true
+  52 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  52 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  52 | scholarship  | PrimitiveReturnsMutator                | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+  52 | scholarship  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  52 | scholarship  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  52 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  52 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  53 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  53 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  53 | scholarship  | PrimitiveReturnsMutator                | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+  53 | scholarship  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  53 | scholarship  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  53 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  53 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+  54 | scholarship  | ConditionalsBoundaryMutator            | changed conditional boundary
+  54 | scholarship  | PrimitiveReturnsMutator                | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+  54 | scholarship  | RemoveConditionalMutator_ORDER_ELSE    | removed conditional - replaced comparison check with false
+  54 | scholarship  | RemoveConditionalMutator_ORDER_IF      | removed conditional - replaced comparison check with true
+SURVIVED total: 46
